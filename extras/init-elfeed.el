@@ -28,7 +28,7 @@
 		  ("https://neozhaoliang.github.io/atom.xml" Math)
 		  ("https://johncarlosbaez.wordpress.com/feed/" Math)
 		  ("https://lilianweng.github.io/index.xml" AI)
-		  ;; ("https://rss.arxiv.org/rss/cs.RO" RO)
+		  ("https://rss.arxiv.org/rss/cs.RO" RO)
 		  ;; ("https://rss.arxiv.org/rss/cs.CV" CV)
 		  ("https://www.ruanyifeng.com/blog/atom.xml" IT)))
   :config

@@ -17,6 +17,7 @@
 (setopt frame-inhibit-implied-resize t)
 (setopt redisplay-skip-fontification-on-input t)
 (setopt read-process-output-max (* 8 1024 1024))
+(setopt package-quickstart t)
 
 (setq-default bidi-display-reordering nil)
 

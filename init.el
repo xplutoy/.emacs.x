@@ -104,6 +104,7 @@
  '(org-export-with-broken-links 'mark)
  '(org-fontify-done-headline nil)
  '(org-fontify-quote-and-verse-blocks t)
+ '(org-fontify-whole-heading-line t)
  '(org-footnote-auto-adjust t)
  '(org-footnote-section nil)
  '(org-goto-interface 'outline-path-completion)
@@ -218,6 +219,8 @@
 
 (windmove-default-keybindings 'control)
 (windmove-swap-states-default-keybindings '(control shift))
+
+(add-hook 'text-mode-hook #'word-wrap-whitespace-mode)
 
 (defun yx/global-minor-mode-init-h ()
   "Toggle frequently used global minor modes."
