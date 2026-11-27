@@ -47,7 +47,8 @@
   :init
   (setq olivetti-style 'nil)
   (setq olivetti-mode-map nil)
-  (add-hook 'olivetti-mode-hook (lambda () (setq line-spacing 0.2))))
+  (add-hook 'olivetti-mode-hook
+	    (lambda () (setq line-spacing (cons 0.1 0.1)))))
 
 
 (provide 'init-tools)

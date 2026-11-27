@@ -43,6 +43,8 @@
 
 ;; (require 'init-pyim)
 
+(require 'init-org-modern)
+
 ;;; User:
 
 ;; (setq url-proxy-services '(("http" . "127.0.0.1:7897")
