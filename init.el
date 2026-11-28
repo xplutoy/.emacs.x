@@ -262,7 +262,6 @@
 (keymap-global-unset "C-<wheel-down>")
 
 (keymap-global-set "C-/"      #'undo-only)
-(keymap-global-set "M-`"      #'other-frame)
 (keymap-global-set "M-0"      #'delete-window)
 (keymap-global-set "M-1"      #'delete-other-windows)
 (keymap-global-set "M-["      #'scroll-other-window-down)
