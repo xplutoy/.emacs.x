@@ -57,6 +57,7 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
   winget install -e --id sharkdp.fd
   winget install -e --id BurntSushi.ripgrep.GNU
   winget install -e --id uutils.coreutils
+  winget install -e --id MiKTeX.MiKTeX
 #+end_src
 
 *** MacOS
