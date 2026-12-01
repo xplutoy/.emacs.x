@@ -99,6 +99,7 @@
  '(org-agenda-skip-timestamp-if-deadline-is-shown t)
  '(org-agenda-skip-timestamp-if-done t)
  '(org-agenda-span 'day)
+ '(org-agenda-start-with-follow-mode t)
  '(org-blank-before-new-entry '((heading) (plain-list-item)))
  '(org-cite-export-processors '((t basic "numeric" "numeric")))
  '(org-crypt-key nil)
