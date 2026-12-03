@@ -10,7 +10,7 @@
 ;;; Code:
 
 (use-package valign
-  :hook (org-mode . valign-mode)
+  :hook (org-mode . valign-mode))
 
 (provide 'init-valign)
 ;;; init-valign.el ends here
