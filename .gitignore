@@ -27,3 +27,4 @@
 
 # Local machine config — copy user-config.example and edit, don't track it.
 /user-config.el
+/etc/rime/

@@ -1,0 +1,27 @@
+;;; -*- lexical-binding: t -*-
+
+;; Author:  xplutoyz
+;; Created: 2026-12-05 09:49:34
+
+;;; Commentary:
+
+;;
+
+;;; Code:
+
+
+(use-package rimel
+  :init
+  (setq default-input-method "rimel")
+  (setq liberime-auto-build t)
+  (setq liberime-user-data-dir (no-littering-expand-etc-file-name "rime"))
+  (setq rimel-schema "double_pinyin_flypy")
+  (setq rimel-disable-predicates '(rimel-predicate-prog-in-code-p
+				   rimel-predicate-after-alphabet-char-p
+				   rimel-predicate-current-uppercase-letter-p
+				   rimel-predicate-org-in-src-block-p))
+  (rimel-regexp-mode 1)
+  (keymap-global-set "M-i" #'rimel-convert-string-at-point))
+
+(provide 'init-rimel)
+;;; init-rimel.el ends here
