@@ -18,7 +18,7 @@
  '(abbrev-mode t)
  '(auto-revert-avoid-polling t)
  '(auto-revert-verbose nil)
- '(auto-save-visited-interval 10)
+ '(auto-save-visited-interval 15)
  '(backward-delete-char-untabify-method 'hungry)
  '(bidi-paragraph-direction 'left-to-right)
  '(calendar-date-style 'iso)

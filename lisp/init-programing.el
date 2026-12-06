@@ -57,10 +57,8 @@
 ;;; Ide+
 
 (use-package magit
-  :bind (("C-c g" . magit-dispatch)
-	 ("C-c v" . magit-file-dispatch))
+  :bind (("C-c v" . magit-file-dispatch))
   :custom
-  (magit-clone-default-directory "~/workspace/")
   (magit-save-repository-buffers 'dontask)
   (magit-diff-refine-hunk 'all)
   (magit-bury-buffer-function #'magit-restore-window-configuration)

@@ -24,6 +24,7 @@
 		  ("https://lilianweng.github.io/index.xml")
 		  ("https://rss.arxiv.org/rss/cs.RO" :no-update t)
 		  ("https://rss.arxiv.org/rss/cs.CV" :no-update t)
+		  ("https://manateelazycat.github.io/feed.xml")
 		  ("https://www.ruanyifeng.com/blog/atom.xml")))
   :config
   (when yx/winp
