@@ -11,10 +11,14 @@
   :config
   (add-to-list 'sis-prefix-override-keys "M-s")
   (add-to-list 'sis-prefix-override-keys "M-g")
-  (if yx/macp
-      (sis-ism-lazyman-config "com.apple.keylayout.ABC"
-			      "com.apple.inputmethod.SCIM.Shuangpin")
-    (sis-ism-lazyman-config "1" "2" 'fcitx5))
+  (cond
+   (yx/macp
+    (sis-ism-lazyman-config "com.apple.keylayout.ABC"
+			    "com.apple.inputmethod.SCIM.Shuangpin"))
+   (yx/winp
+    (sis-ism-lazyman-config nil t 'w32))
+   (t
+    (sis-ism-lazyman-config "1" "2" 'fcitx5)))
   (sis-global-inline-mode +1)
   (sis-global-respect-mode +1))
 

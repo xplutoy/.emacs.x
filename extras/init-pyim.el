@@ -13,11 +13,8 @@
   :init
   (setq default-input-method "pyim")
   (pyim-default-scheme 'xiaohe-shuangpin)
-  (setq pyim-punctuation-translate-p '(no))
   (setq pyim-english-input-switch-functions '(pyim-probe-org-speed-commands
 					      pyim-probe-org-structure-template)))
-
-(toggle-input-method nil nil)
 
 (provide 'init-pyim)
 ;;; init-pyim.el ends here
