@@ -10,11 +10,16 @@
 ;;; Code:
 
 (use-package pyim
-  :init
-  (setq default-input-method "pyim")
+  :custom
+  (default-input-method "pyim")
+  (pyim-english-input-switch-functions '(pyim-probe-auto-english
+					 pyim-probe-program-mode
+					 pyim-probe-org-speed-commands
+					 pyim-probe-org-structure-template))
+  :config
   (pyim-default-scheme 'xiaohe-shuangpin)
-  (setq pyim-english-input-switch-functions '(pyim-probe-org-speed-commands
-					      pyim-probe-org-structure-template)))
+  (use-package pyim-basedict)
+  (pyim-basedict-enable))
 
 (provide 'init-pyim)
 ;;; init-pyim.el ends here
