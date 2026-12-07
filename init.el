@@ -21,6 +21,10 @@
  '(auto-save-visited-interval 15)
  '(backward-delete-char-untabify-method 'hungry)
  '(bidi-paragraph-direction 'left-to-right)
+ '(c-default-style
+   '((c-mode . "linux") (c++-mode . "linux") (java-mode . "java") (awk-mode . "awk") (other . "gnu")))
+ '(c-ts-indent-offset 8)
+ '(c-ts-mode-indent-style 'linux)
  '(calendar-date-style 'iso)
  '(calendar-week-start-day 1)
  '(comint-scroll-to-bottom-on-input t)

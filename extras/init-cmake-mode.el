@@ -9,12 +9,7 @@
 
 ;;; Code:
 
-(c-set-offset 'innamespace 0)
-
-(add-hook 'c++-mode-hook #'eglot-ensure)
-
 (use-package cmake-mode)
 
-
-(provide 'init-cpp)
-;;; init-cpp.el ends here
+(provide 'init-cmake-mode)
+;;; init-cmake-mode.el ends here

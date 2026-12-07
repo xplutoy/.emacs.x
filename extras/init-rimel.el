@@ -21,6 +21,8 @@
 				   rimel-predicate-current-uppercase-letter-p
 				   rimel-predicate-org-in-src-block-p))
   (rimel-regexp-mode 1)
+  (add-to-list 'rimel-keymap '("M-n" . "<next>"))
+  (add-to-list 'rimel-keymap '("M-p" . "<prior>"))
   (keymap-global-set "M-i" #'rimel-convert-string-at-point))
 
 (provide 'init-rimel)

@@ -80,11 +80,14 @@
 ;;; Langs
 
 ;; python
-
 (with-eval-after-load 'python
   (add-to-list 'project-vc-extra-root-markers "pyproject.toml")
   (add-to-list 'python-shell-completion-native-disabled-interpreters "python"))
+(add-hook 'python-mode-hook #'eglot-ensure)
 
+;; c/cpp
+(c-set-offset 'innamespace 0)
+(add-hook 'c++-mode-hook #'eglot-ensure)
 
 (provide 'init-programing)
 ;;; init-programing.el ends here
