@@ -12,14 +12,18 @@
 (use-package pyim
   :custom
   (default-input-method "pyim")
+  (pyim-enable-shortcode nil)
   (pyim-english-input-switch-functions '(pyim-probe-auto-english
 					 pyim-probe-program-mode
 					 pyim-probe-org-speed-commands
 					 pyim-probe-org-structure-template))
+  (pyim-punctuation-half-width-functions '(pyim-probe-punctuation-line-beginning
+					   pyim-probe-punctuation-after-punctuation))
   :config
-  (pyim-default-scheme 'xiaohe-shuangpin)
   (use-package pyim-basedict)
-  (pyim-basedict-enable))
+  (pyim-basedict-enable)
+  (pyim-default-scheme 'xiaohe-shuangpin)
+  (keymap-global-set "M-i" #'pyim-convert-string-at-point))
 
 (provide 'init-pyim)
 ;;; init-pyim.el ends here
