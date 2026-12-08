@@ -303,7 +303,7 @@
 
 (use-package mode-line-invisible-mode
   :ensure nil
-  :hook (help-mode term-mode shell-mode eshell-mode comint-mode))
+  :hook (help-mode term-mode shell-mode eshell-mode comint-mode eat-mode ghostel-mode))
 
 ;;; UI
 

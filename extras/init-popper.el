@@ -10,8 +10,8 @@
 ;;; Code:
 
 (use-package popper
-  :bind (("C-`"   . popper-toggle)
-	 ("M-`"   . popper-cycle)
+  :bind (("M-`"   . popper-toggle)
+	 ("C-`"   . popper-cycle)
 	 ("C-M-`" . popper-toggle-type))
   :custom
   (popper-reference-buffers
@@ -26,12 +26,12 @@
      "\\*Customize Option.*\\*$"
      "\\*Async Shell Command\\*"
      "\\*Calendar\\*$"
-     "\\*eat\\*"
      "^\\*Process List\\*$" process-menu-mode
      "^\\*.*eshell.*\\*.*$" eshell-mode
      "^\\*.*shell.*\\*.*$" shell-mode
      "^\\*.*terminal.*\\*.*$" term-mode
      "^\\*ghostel\\*$" ghostel-mode
+     "\\*eat\\*" eat-mode
      "\\*Agenda Commands\\*"
      "\\*Org Select\\*"
      "\\*Capture\\*" "^CAPTURE-.*\\.org*"

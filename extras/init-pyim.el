@@ -13,6 +13,7 @@
   :custom
   (default-input-method "pyim")
   (pyim-enable-shortcode nil)
+  (pyim-candidates-search-buffer-p nil)
   (pyim-english-input-switch-functions '(pyim-probe-auto-english
 					 pyim-probe-program-mode
 					 pyim-probe-org-speed-commands

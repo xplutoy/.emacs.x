@@ -33,7 +33,7 @@
 
 (require 'init-popper)
 
-(require 'init-terminal)
+(require 'init-term)
 
 (require 'init-diff-hl)
 
