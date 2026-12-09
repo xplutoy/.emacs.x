@@ -54,6 +54,11 @@
   (keymap-set flymake-mode-map "M-g n" #'flymake-goto-next-error)
   (keymap-set flymake-mode-map "C-c l d" #'flymake-show-buffer-diagnostics))
 
+(when (executable-find "ctags")
+  ;; "Universal Ctags can write etags-format TAGS files."
+  (setopt etags-regen-program "ctags"))
+(etags-regen-mode +1)
+
 ;;; Ide+
 
 (use-package magit

@@ -24,7 +24,6 @@
 (prefer-coding-system 'utf-8)
 (set-language-environment "UTF-8")
 
-;; (defvar yx/en-font "Iosevka")
 (defvar yx/font-en-v "Aporetic Sans")
 (defvar yx/font-en-f "Aporetic Sans Mono")
 (defvar yx/font-cn "LXGW WenKai Mono Screen")
@@ -35,21 +34,19 @@
 
 (let ((my-frame-alist '((width . (text-pixels . 1000))
 			(height . (text-pixels . 700))
-			(menu-bar-lines . nil)
-			(tool-bar-lines . nil)
-			(vertical-scroll-bars . nil))))
+			(menu-bar-lines . 0)
+			(tool-bar-lines . 0)
+			(vertical-scroll-bars))))
   (dolist (lst my-frame-alist)
     (add-to-list 'default-frame-alist lst)))
-
 (when (featurep 'ns)
-  (add-to-list 'default-frame-alist '(ns-transparent-titlebar . t)))
+  (push '(ns-transparent-titlebar . t) default-frame-alist))
 
 ;; avoid flashing at startup
 (defun yx/avoid-flashing-at-startup ()
   "Avoid flashing at startup via delaying `make-frame-visible'."
   (push '(visibility . nil) initial-frame-alist)
   (add-hook 'emacs-startup-hook #'make-frame-visible))
-
 (yx/avoid-flashing-at-startup)
 
 (advice-add #'display-startup-echo-area-message :override #'ignore)
