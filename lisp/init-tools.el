@@ -50,6 +50,22 @@
   (add-hook 'olivetti-mode-hook
 	    (lambda () (setq line-spacing (cons 0.1 0.1)))))
 
+(use-package xutil
+  :vc (:url "https://github.com/xplutoy/xutil.el" :rev :newest)
+  :bind (("C-^" . xutil-top-join-line)
+	 ("C-g" . xutil-keyboard-quit)
+	 ("C-c <up>" . xutil-move-region-up)
+	 ("C-c <down>" . xutil-move-region-down)
+	 ("C-c C-d" . xutil-delete-this-file)
+	 ("C-x n ." . xutil-narrow-or-widen-dwim)
+	 ("M-;" . xutil-comment-dwim)
+	 ("M-o" . xutil-quick-window-jump)
+	 ("M-s h ." . xutil-toggle-highlight-at-point)
+	 ("M-s r" . xutil-replace-symbol-at-point)
+	 ("M-s / g" . xutil-github-search))
+  :config
+  (xutil-hl-todo-mode +1))
+
 
 (provide 'init-tools)
 ;;; init-tools.el ends here

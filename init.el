@@ -348,8 +348,6 @@
 
 (add-to-list 'load-path "~/.emacs.d/lisp")
 
-(require 'init-utils)
-
 (require 'init-tools)
 
 (require 'init-completion)
