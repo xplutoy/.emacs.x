@@ -16,7 +16,7 @@
   (project-x-auto-save-delay 5)
   (project-prompter #'project-x--project-prompt)
   (project-x-restore-last-project-on-startup nil)
-  (project-x-window-list-file (no-littering-expand-var-file-name "project-x-window-list")))
+  (project-x-window-list-file (nol-expand-var "project-x-window-list")))
 
 (provide 'init-project-x)
 ;;; init-project-x.el ends here

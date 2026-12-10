@@ -22,7 +22,7 @@
 
 (setopt org-attach-id-dir my-org-attach-dir)
 (setopt org-agenda-diary-file (file-name-concat org-directory "diary.org"))
-(setopt org-preview-latex-image-directory (no-littering-expand-var-file-name "ltximg/"))
+(setopt org-preview-latex-image-directory (nol-expand-var "ltximg/"))
 (setopt org-cite-global-bibliography `(,(expand-file-name "bibliography.bib" org-directory)))
 (setopt org-yank-image-save-method (expand-file-name "images" my-org-attach-dir))
 

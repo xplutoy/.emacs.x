@@ -15,6 +15,8 @@
   :config
   (with-eval-after-load 'recentf
     (add-to-list 'recentf-exclude no-littering-var-directory))
+  (defalias 'nol-expand-etc #'no-littering-expand-etc-file-name)
+  (defalias 'nol-expand-var #'no-littering-expand-var-file-name)
   (no-littering-theme-backups))
 
 (use-package avy
@@ -65,6 +67,18 @@
 	 ("M-s / g" . xutil-github-search))
   :config
   (xutil-hl-todo-mode +1))
+
+(use-package gnus
+  :ensure nil
+  :config
+  (setopt gnus-home-directory (nol-expand-var "gnus"))
+  (setopt gnus-directory (expand-file-name "news" gnus-home-directory))
+  (setopt gnus-select-method '(nntp "news.gmane.io"))
+  (setopt gnus-secondary-select-methods
+	  '((nnimap "foxmail.cs"
+		    (nnimap-stream tls)
+		    (nnimap-address "imap.qq.com"))))
+  (add-hook 'gnus-group-mode-hook #'gnus-topic-mode))
 
 
 (provide 'init-tools)

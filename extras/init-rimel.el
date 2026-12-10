@@ -14,7 +14,7 @@
   :init
   (setq default-input-method "rimel")
   (setq liberime-auto-build t)
-  (setq liberime-user-data-dir (no-littering-expand-etc-file-name "rime"))
+  (setq liberime-user-data-dir (nol-expand-etc "rime"))
   (setq rimel-schema "double_pinyin_flypy")
   (setq rimel-disable-predicates '(rimel-predicate-prog-in-code-p
 				   rimel-predicate-after-alphabet-char-p
