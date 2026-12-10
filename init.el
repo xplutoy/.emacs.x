@@ -66,6 +66,7 @@
  '(gdb-restore-window-configuration-after-quit t)
  '(global-auto-revert-non-file-buffers t)
  '(global-hl-line-sticky-flag 'window)
+ '(gnus-always-read-dribble-file t)
  '(gnus-interactive-exit nil)
  '(gnus-read-newsrc-file nil)
  '(gnus-save-newsrc-file nil)
@@ -232,9 +233,6 @@
 
 (setopt epa-file-encrypt-to user-mail-address)
 (setopt frame-title-format '(buffer-file-name "%f" ("%b")))
-
-(setopt smtpmail-smtp-server "smtp.qq.com")
-(setopt gnus-select-method '(nnimap "foxmail.cs" (nnimap-address "imap.qq.com")))
 
 (setopt display-buffer-alist '(("\\`\\*\\(Org Links\\|Compile-Log\\)\\*\\'"
 				(display-buffer-no-window)

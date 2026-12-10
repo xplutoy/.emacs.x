@@ -70,13 +70,17 @@
 
 (use-package gnus
   :ensure nil
-  :config
+  :init
+  (setopt smtpmail-smtp-user user-mail-address)
+  (setopt smtpmail-smtp-server "smtp.qq.com")
+  (setopt smtpmail-smtp-service 465)
+  (setopt smtpmail-stream-type 'tls)
   (setopt gnus-home-directory (nol-expand-var "gnus"))
   (setopt gnus-directory (expand-file-name "news" gnus-home-directory))
   (setopt gnus-select-method '(nntp "news.gmane.io"))
   (setopt gnus-secondary-select-methods
-	  '((nnimap "foxmail.cs"
-		    (nnimap-stream tls)
+	  `((nnimap "foxmail.cs"
+		    (nnimap-user ,user-mail-address)
 		    (nnimap-address "imap.qq.com"))))
   (add-hook 'gnus-group-mode-hook #'gnus-topic-mode))
 
