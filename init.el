@@ -54,6 +54,7 @@
  '(eglot-sync-connect nil)
  '(elisp-fontify-semantically t)
  '(enable-recursive-minibuffers t)
+ '(epa-file-cache-passphrase-for-symmetric-encryption t)
  '(epa-keys-select-method 'minibuffer)
  '(epg-pinentry-mode 'loopback)
  '(eshell-history-isearch 'dwim)
@@ -232,7 +233,10 @@
 (setopt user-mail-address "yangxue.cs@foxmail.com")
 
 (setopt epa-file-encrypt-to user-mail-address)
-(setopt frame-title-format '(buffer-file-name "%f" ("%b")))
+
+(setopt auth-sources `("~/.authinfo"
+		       "~/.authinfo.gpg"
+		       ,(expand-file-name ".authinfo.gpg" user-emacs-directory)))
 
 (setopt display-buffer-alist '(("\\`\\*\\(Org Links\\|Compile-Log\\)\\*\\'"
 				(display-buffer-no-window)
@@ -320,6 +324,7 @@
 
 (setopt nobreak-char-display nil)
 (setopt mode-line-end-spaces '(:eval (if (display-graphic-p) " 　" "-%-")))
+(setopt frame-title-format '(buffer-file-name "%f" ("%b")))
 
 ;;; System
 
