@@ -39,5 +39,11 @@
   (add-hook 'gptel-mode-hook #'gptel-highlight-mode)
   (add-hook 'gptel-post-response-functions #'gptel-end-of-response))
 
+(use-package gptel-agent
+  :vc ( :url "https://github.com/karthink/gptel-agent"
+	:rev :newest)
+  :bind ("C-c g g" . gptel-agent)
+  :config (gptel-agent-update))
+
 (provide 'init-gptel)
 ;;; init-gptel.el ends here

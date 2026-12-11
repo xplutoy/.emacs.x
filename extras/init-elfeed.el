@@ -14,7 +14,7 @@
   :custom
   (elfeed-curl-timeout 5)
   (elfeed-feeds '(("https://planet.emacslife.com/atom.xml")
-		  ("https://towardsdatascience.com/feed" :fetch-link t)
+		  ("https://towardsdatascience.com/feed")
 		  ("https://www.cppstories.com/index.xml")
 		  ("https://federicosarrocco.com/rss.xml")
 		  ("https://eli.thegreenplace.net/feeds/all.atom.xml")
@@ -24,7 +24,7 @@
 		  ("https://lilianweng.github.io/index.xml")
 		  ("https://rss.arxiv.org/rss/cs.RO" :no-update t)
 		  ("https://rss.arxiv.org/rss/cs.CV" :no-update t)
-		  ("https://manateelazycat.github.io/feed.xml")
+		  ("https://manateelazycat.github.io/feed.xml" :title "LazyCat")
 		  ("https://www.ruanyifeng.com/blog/atom.xml")))
   :config
   (when yx/winp
