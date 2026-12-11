@@ -46,7 +46,7 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
     allow-loopback-pinentry
 #+end_src
 
-**** 安装 rg/find/grep/git/diff
+**** 安装 rg/find/grep/git/diff/pwsh/curl
 
 #+begin_src shell
   winget install -e --id GnuWin32.DiffUtils
@@ -58,6 +58,8 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
   winget install -e --id BurntSushi.ripgrep.GNU
   winget install -e --id uutils.coreutils
   winget install -e --id MiKTeX.MiKTeX
+  winget install -e --id Microsoft.PowerShell --source winget
+  winget install -e --id cURL.cURL
 #+end_src
 
 *** MacOS
