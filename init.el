@@ -151,6 +151,7 @@
  '(org-startup-folded 'show2levels)
  '(org-startup-with-latex-preview t)
  '(org-support-shift-select t)
+ '(org-tags-column 0)
  '(org-todo-keywords
    '((sequence "TODO(t!)" "NEXT(n!)" "WAIT(w@/!)" "|" "DONE(d!)" "PEND(p!)" "CANC(c@/!)")))
  '(org-use-speed-commands t)

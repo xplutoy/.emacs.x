@@ -10,9 +10,9 @@
 ;;; Code:
 
 (use-package gptel
-  :bind (("C-c g r" . gptel-rewrite)
-	 ("C-c <return>" . gptel-send)
-	 ("C-c C-<return>" . gptel-menu))
+  :bind (("C-z r" . gptel-rewrite)
+	 ("C-z m" . gptel-menu)
+	 ("C-z <return>" . gptel-send))
   :init
   (gptel-make-deepseek "DeepSeek"
     :key 'gptel-api-key
@@ -37,7 +37,7 @@
 (use-package gptel-agent
   :vc ( :url "https://github.com/karthink/gptel-agent"
 	:rev :newest)
-  :bind ("C-c g g" . gptel-agent)
+  :bind ("C-z a" . gptel-agent)
   :config (gptel-agent-update))
 
 (provide 'init-gptel)

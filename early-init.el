@@ -42,12 +42,8 @@
 (when (featurep 'ns)
   (push '(ns-transparent-titlebar . t) default-frame-alist))
 
-;; avoid flashing at startup
-(defun yx/avoid-flashing-at-startup ()
-  "Avoid flashing at startup via delaying `make-frame-visible'."
-  (push '(visibility . nil) initial-frame-alist)
-  (add-hook 'emacs-startup-hook #'make-frame-visible))
-(yx/avoid-flashing-at-startup)
+(push '(visibility . nil) initial-frame-alist)
+(add-hook 'emacs-startup-hook #'make-frame-visible))
 
 (advice-add #'display-startup-echo-area-message :override #'ignore)
 

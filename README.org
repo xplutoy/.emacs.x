@@ -51,6 +51,7 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
     allow-emacs-pinentry
     allow-loopback-pinentry
 #+end_src
+
 **** 安装 rg/find/grep/git/diff/pwsh/curl
 
 #+begin_src shell
