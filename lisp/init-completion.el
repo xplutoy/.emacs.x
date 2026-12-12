@@ -34,10 +34,11 @@
 
 (use-package embark
   :bind (("C-." . embark-act)
-	 ("C-;" . embark-dwim)
-	 ("C-h B" . embark-bindings))
+	 ("C-;" . embark-dwim))
   :init
-  (setq prefix-help-command #'embark-prefix-help-command))
+  (setq prefix-help-command #'embark-prefix-help-command)
+  (with-eval-after-load 'flyspell
+    (keymap-unset flyspell-mode-map "C-." nil)))
 
 (use-package consult
   :bind (("C-x b"   . consult-buffer)
@@ -59,7 +60,7 @@
 	 ("M-s M-k" . consult-focus-lines)
 	 ("M-g i"   . consult-imenu)
 	 ("M-g g"   . consult-goto-line)
-	 ("M-g h"   . consult-outline)
+	 ("M-g o"   . consult-outline)
 	 ("M-g a"   . consult-org-agenda)
 	 ("M-'"     . consult-register-store)
 	 ("M-g '"   . consult-register)

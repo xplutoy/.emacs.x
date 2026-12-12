@@ -19,6 +19,7 @@
 (add-hook 'prog-mode-hook #'word-wrap-whitespace-mode)
 (add-hook 'prog-mode-hook #'delete-trailing-whitespace-mode)
 (add-hook 'prog-mode-hook #'display-line-numbers-mode)
+(add-hook 'prog-mode-hook #'flyspell-prog-mode)
 
 (with-eval-after-load 'eshell
   (defun yx/eshell-init-h ()
