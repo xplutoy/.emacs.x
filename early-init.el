@@ -43,7 +43,7 @@
   (push '(ns-transparent-titlebar . t) default-frame-alist))
 
 (push '(visibility . nil) initial-frame-alist)
-(add-hook 'emacs-startup-hook #'make-frame-visible))
+(add-hook 'emacs-startup-hook #'make-frame-visible)
 
 (advice-add #'display-startup-echo-area-message :override #'ignore)
 

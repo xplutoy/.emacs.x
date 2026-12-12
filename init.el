@@ -76,6 +76,7 @@
  '(help-window-keep-selected t)
  '(help-window-select t)
  '(hs-display-lines-hidden t)
+ '(hs-show-indicators t)
  '(hscroll-margin 2)
  '(ibuffer-default-sorting-mode 'major-mode)
  '(ibuffer-human-readable-size t)
@@ -243,6 +244,7 @@
 (windmove-default-keybindings 'control)
 (windmove-swap-states-default-keybindings '(control shift))
 
+(add-hook 'text-mode-hook #'visual-wrap-prefix-mode)
 (add-hook 'text-mode-hook #'word-wrap-whitespace-mode)
 
 (defun yx/global-minor-mode-init-h ()
