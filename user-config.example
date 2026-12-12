@@ -49,6 +49,8 @@
 
 (require 'init-valign)
 
+(require 'init-flash)
+
 ;;; User:
 
 ;; (setq url-proxy-services '(("http" . "127.0.0.1:7897")

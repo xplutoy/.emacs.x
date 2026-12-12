@@ -19,11 +19,6 @@
   (defalias 'nol-expand-var #'no-littering-expand-var-file-name)
   (no-littering-theme-backups))
 
-(use-package avy
-  :bind (("M-g w" . avy-goto-word-1)
-	 ("M-g l" . avy-goto-line)
-	 ("M-g c" . avy-goto-char-timer)))
-
 (use-package expreg
   :bind (("C-M-=" . expreg-expand)
 	 ("C-M--" . expreg-contract)))
