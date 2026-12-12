@@ -11,11 +11,13 @@
 ;;; Code:
 
 (use-package vertico
-  :hook (after-init . vertico-mode)
-  :bind ( :map vertico-map
-	  ("RET" . vertico-directory-enter)
-	  ("DEL" . vertico-directory-delete-char)
-	  ("M-q" . vertico-quick-insert))
+  :hook ((after-init . vertico-mode)
+	 (minibuffer-setup-hook . vertico-repeat-save))
+  :bind (("M-r" . vertico-repeat)
+	 :map vertico-map
+	 ("RET" . vertico-directory-enter)
+	 ("DEL" . vertico-directory-delete-char)
+	 ("M-q" . vertico-quick-insert))
   :config
   (vertico-indexed-mode +1)
   (vertico-multiform-mode +1))

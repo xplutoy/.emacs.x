@@ -10,12 +10,18 @@
 ;;; Code:
 
 (use-package evil
-  :init
-  (setq evil-respect-visual-line-mode t)
-  (setq evil-want-abbrev-expand-on-insert-exit t)
-  (setq evil-want-keybinding nil)
-  (setq evil-undo-system 'undo-redo)
-  (setq evil-disable-insert-state-bindings t))
+  :custom
+  (evil-default-state 'emacs)
+  (evil-motion-state-modes nil)
+  (evil-respect-visual-line-mode t)
+  (evil-want-abbrev-expand-on-insert-exit t)
+  (evil-want-keybinding nil)
+  (evil-undo-system 'undo-redo)
+  (evil-symbol-word-search t)
+  (evil-disable-insert-state-bindings t)
+  :config
+  (evil-set-leader 'normal (kbd "SPC"))
+  (evil-set-initial-state 'prog-mode 'normal))
 
 (provide 'init-evil)
 ;;; init-evil.el ends here
