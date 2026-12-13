@@ -30,5 +30,5 @@
   (setopt ghostel-shell (or (executable-find "pwsh") (getenv "SHELL")))
   (add-to-list 'project-switch-commands '(ghostel-project "Ghostel") t))
 
-(provide 'init-term)
-;;; init-term.el ends here
+(provide 'init-terminal)
+;;; init-terminal.el ends here

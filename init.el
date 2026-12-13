@@ -365,12 +365,27 @@
 (add-to-list 'load-path (locate-user-emacs-file "lisp"))
 (add-to-list 'load-path (locate-user-emacs-file "extras"))
 
+;;;; core
 (require 'init-tools)
-
 (require 'init-completion)
-
 (require 'init-writing)
-
 (require 'init-programing)
+
+;;;; extras
+(require 'init-gcmh)
+(require 'init-gptel)
+(require 'init-denote)
+(require 'init-howm)
+(require 'init-color-rg)
+(require 'init-ultra-scroll)
+(require 'init-spacious-padding)
+(require 'init-elfeed)
+(require 'init-kirigami)
+(require 'init-casual)
+(require 'init-popper)
+(require 'init-terminal)
+(require 'init-diff-hl)
+(require 'init-pyim)
+(require 'init-org-transclusion)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
