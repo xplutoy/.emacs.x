@@ -340,17 +340,18 @@
   (setenv "PATH" (string-join exec-path path-separator)))
 
 (when yx/macp
-  (let ((my-paths `("~/.local/bin"
-		    "/Library/TeX/texbin"
-		    ,(concat (invocation-directory) "bin"))))
-    (yx/exec-path-and-PATH-update my-paths)))
+  (yx/exec-path-and-PATH-update `("~/.local/bin"
+				  "/Library/TeX/texbin"
+				  ,(concat (invocation-directory) "bin"))))
 
 (when yx/winp
   (w32-register-hot-key [s-])
   (w32-register-hot-key [H-])
   (setopt w32-pipe-read-delay 0)
   (setopt w32-get-true-file-attributes nil)
-  (setopt w32-pipe-buffer-size  (* 64 1024)))
+  (setopt w32-pipe-buffer-size  (* 64 1024))
+  (yx/exec-path-and-PATH-update '("C:\\msys64\\ucrt64\\bin"
+				  "C:\\msys64\\usr\bin")))
 
 ;;; Extras
 

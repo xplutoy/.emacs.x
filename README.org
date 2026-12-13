@@ -12,26 +12,25 @@ An Emacs Configuration that Meets My Minimum Requirements.
 
 Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
 
-**** 设置 winget 源
-
-#+begin_src shell
-  winget source edit --name winget --priority 1
-#+end_src
-
 **** 安装 msys2 和 unix tools
 
 #+begin_src shell
-  # msys2
+  # MSYS2, First, use the UCRT environment.
   winget install -e --id MSYS2.MSYS2
+  # update
   pacman -Syu
-  # diff
-  pacman -S diffutils
-  # aspell
+  # search
+  pacman -Ss <package>
+  # install
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-gcc
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-ripgrep
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-aspell
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-aspell-en
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-diffutils
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-gnupg
 #+end_src
 
-设置 msys2 环境。新增 MSYSTEM 环境变量，值为 UCRT64。
+有些工具也可以通过 =winget= 单独安装，如下
 
 **** 安装 gnupg
 
