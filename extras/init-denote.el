@@ -17,7 +17,7 @@
   :custom
   (denote-directory org-directory)
   (denote-prompts '(subdirectory title keywords template))
-  (denote-known-keywords nil)
+  (denote-known-keywords '("life" "study" "career" "ai" "robot"))
   (denote-date-prompt-use-org-read-date t)
   (denote-org-store-link-to-heading nil)
   (denote-dired-directories-include-subdirectories t)

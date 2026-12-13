@@ -96,7 +96,7 @@
 (use-package htmlize)
 
 (defvar my-blog-dir (expand-file-name "blog" org-directory))
-(defvar my-blog-publish-dir "~/workspace/xplutoy.github.io/")
+(defvar my-blog-publish-dir "~/xplutoy.github.io/")
 
 (defvar my-blog-head "<link rel='stylesheet' href='/static/org.css' type='text/css'/>")
 (defvar my-blog-preamble '(("en" "<nav class='nav'> <a href='/about.html' class='button'>HOME</a> <a href='/index.html' class='button'>BLOG</a></nav><hr/>")))

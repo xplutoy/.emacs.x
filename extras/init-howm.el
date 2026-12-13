@@ -14,7 +14,8 @@
   :init
   (require 'howm-org)
   (setq howm-keyword-case-fold-search t)
-  (setq howm-directory (expand-file-name "howms" org-directory)))
+  (setq howm-directory (expand-file-name "fleeting" org-directory))
+  (add-hook 'org-mode-hook #'howm-mode))
 
 (provide 'init-howm)
 ;;; init-howm.el ends here
