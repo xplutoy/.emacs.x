@@ -173,6 +173,7 @@
  '(remote-file-name-inhibit-auto-save t)
  '(remote-file-name-inhibit-auto-save-visited t)
  '(remote-file-name-inhibit-locks t)
+ '(repeat-exit-timeout 2.0)
  '(require-final-newline t)
  '(ring-bell-function 'ignore)
  '(safe-local-variable-directories '("~/.emacs.d/" "~/org-notes/"))
@@ -351,16 +352,18 @@
   (setopt w32-get-true-file-attributes nil)
   (setopt w32-pipe-buffer-size  (* 64 1024))
   (yx/exec-path-and-PATH-update '("C:\\msys64\\ucrt64\\bin"
-				  "C:\\msys64\\usr\bin")))
+				  "C:\\msys64\\usr\\bin")))
 
 ;;; Extras
 
 (require 'package)
 (require 'use-package-ensure)
 
-(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
+(add-to-list 'package-archives '("gnu-devel" . "https://elpa.gnu.org/devel/"))
 
-(add-to-list 'load-path "~/.emacs.d/lisp")
+(add-to-list 'load-path (locate-user-emacs-file "lisp"))
+(add-to-list 'load-path (locate-user-emacs-file "extras"))
 
 (require 'init-tools)
 

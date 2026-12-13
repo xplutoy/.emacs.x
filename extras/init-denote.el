@@ -10,50 +10,40 @@
 ;;; Code:
 
 (use-package denote
-  :bind (("C-c n n"   . denote-subdirectory)
-	 ("C-c n g"   . denote-grep)
-	 ("C-c n o"   . denote-open-or-create)
-	 ("C-c n i"   . denote-link-or-create)
-	 ("C-c n l l" . denote-find-link)
-	 ("C-c n l b" . denote-find-backlink)
-	 ("C-c n l c" . denote-query-contents-link)
-	 ("C-c n r"   . denote-rename-file-using-front-matter)
-	 ("C-c n C-r" . denote-rename-file))
+  :bind (("C-c n g" . denote-grep)
+	 ("C-c n n" . denote-open-or-create)
+	 ("C-c n l" . denote-link-or-create)
+	 ("C-c n r" . denote-rename-file))
   :custom
   (denote-directory org-directory)
+  (denote-prompts '(subdirectory title keywords template))
   (denote-known-keywords nil)
   (denote-date-prompt-use-org-read-date t)
   (denote-org-store-link-to-heading nil)
   (denote-dired-directories-include-subdirectories t)
   :config
   (denote-rename-buffer-mode +1)
-  (add-hook 'dired-mode-hook #'denote-dired-mode-in-directories))
+  (add-hook 'dired-mode-hook #'denote-dired-mode-in-directories)
+  (add-hook 'context-menu-functions #'denote-context-menu))
 
-(use-package denote-org
-  :bind (("C-c n l h" . denote-org-link-to-heading)
-	 ("C-c n e s" . denote-org-extract-org-subtree)))
+(use-package denote-org)
 
 (use-package denote-journal
+  :bind ("C-c n j" . denote-journal-new-or-existing-entry)
   :hook (calendar-mode . denote-journal-calendar-mode)
-  :init
-  (setopt denote-journal-title-format nil)
-  (keymap-global-set "C-c n j" #'denote-journal-new-entry))
+  :custom
+  (denote-journal-interval 'weekly)
+  (denote-journal-title-format "%Y-%m-%d %A"))
 
 (use-package denote-sequence
-  :bind (("C-c n s s" . denote-sequence)
-	 ("C-c n s f" . denote-sequence-find)
-	 ("C-c n s l" . denote-sequence-link)
-	 ("C-c n s d" . denote-sequence-dired)
-	 ("C-c n s r" . denote-sequence-reparent)
-	 ("C-c n s c" . denote-sequence-convert))
-  :init
-  (setopt denote-sequence-scheme 'alphanumeric))
+  :bind ("C-c n s" . denote-sequence))
 
 (use-package consult-denote
   :bind (("C-c n f" . consult-denote-find)
 	 ("C-c n g" . consult-denote-grep))
-  :init
-  (setopt consult-denote-grep-command #'consult-ripgrep)
+  :config
+  (when (executable-find "rg")
+    (setopt consult-denote-grep-command 'consult-ripgrep))
   (consult-denote-mode +1))
 
 (provide 'init-denote)
