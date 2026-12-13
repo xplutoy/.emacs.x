@@ -11,8 +11,7 @@
 
 (use-package org-transclusion
   :bind (("C-c n t" . org-transclusion-add)
-	 ("C-c n T" . org-transclusion-make-from-link)
-	 ("C-c n m" . org-transclusion-transient-menu)))
+	 ("C-c n T" . org-transclusion-make-from-link)))
 
 (provide 'init-org-transclusion)
 ;;; init-org-transclusion.el ends here

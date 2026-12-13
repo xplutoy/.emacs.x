@@ -17,6 +17,7 @@
   :init (setopt eat-kill-buffer-on-exit t))
 
 (use-package ghostel
+  :after project
   :bind (("C-S-t" . ghostel)
 	 :map project-prefix-map
 	 ("t" . ghostel-project)

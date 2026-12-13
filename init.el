@@ -156,6 +156,7 @@
  '(org-todo-keywords
    '((sequence "TODO(t!)" "NEXT(n!)" "WAIT(w@/!)" "|" "DONE(d!)" "PEND(p!)" "CANC(c@/!)")))
  '(org-use-speed-commands t)
+ '(org-use-tag-inheritance "^@")
  '(org-yank-adjusted-subtrees t)
  '(package-check-signature nil)
  '(prettify-symbols-unprettify-at-point 'right-edge)
@@ -359,8 +360,7 @@
 (require 'package)
 (require 'use-package-ensure)
 
-(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
-(add-to-list 'package-archives '("gnu-devel" . "https://elpa.gnu.org/devel/"))
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 
 (add-to-list 'load-path (locate-user-emacs-file "lisp"))
 (add-to-list 'load-path (locate-user-emacs-file "extras"))
