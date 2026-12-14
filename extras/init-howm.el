@@ -15,7 +15,8 @@
   (require 'howm-org)
   (setq howm-keyword-case-fold-search t)
   (setq howm-directory (expand-file-name "fleeting" org-directory))
-  (add-hook 'org-mode-hook #'howm-mode))
+  ;; (add-hook 'org-mode-hook #'howm-mode) conflict with org-modern
+  )
 
 (provide 'init-howm)
 ;;; init-howm.el ends here
