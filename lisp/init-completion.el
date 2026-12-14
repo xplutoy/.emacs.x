@@ -33,8 +33,8 @@
   :hook (after-init . marginalia-mode))
 
 (use-package embark
-  :bind (("C-." . embark-act)
-	 ("C-;" . embark-dwim))
+  :bind (("C-;" . embark-act)
+	 ("C-." . embark-dwim))
   :init
   (setq prefix-help-command #'embark-prefix-help-command)
   (with-eval-after-load 'flyspell
