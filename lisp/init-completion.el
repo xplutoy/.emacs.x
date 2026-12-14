@@ -76,8 +76,6 @@
   (setq xref-show-xrefs-function #'consult-xref)
   (setq	xref-show-definitions-function #'consult-xref))
 
-(use-package embark-consult)
-
 (use-package consult-dir
   :bind (("C-x C-d" . consult-dir)
 	 :map vertico-map

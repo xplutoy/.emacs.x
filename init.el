@@ -177,7 +177,6 @@
  '(repeat-exit-timeout 2.0)
  '(require-final-newline t)
  '(ring-bell-function 'ignore)
- '(safe-local-variable-directories '("~/.emacs.d/" "~/org-notes/"))
  '(save-place-autosave-interval 60)
  '(scroll-conservatively 20)
  '(scroll-down-aggressively 0.01)
@@ -387,5 +386,8 @@
 (require 'init-diff-hl)
 (require 'init-pyim)
 (require 'init-org-transclusion)
+(require 'init-org-modern)
+(require 'init-valign)
+(require 'init-flash)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
