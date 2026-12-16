@@ -49,13 +49,12 @@
 	 ("C-x M-:" . consult-complex-command)
 	 ("M-X"     . consult-mode-command)
 	 ("M-y"     . consult-yank-pop)
-	 ("M-s g"   . consult-ripgrep)
-	 ("M-s G"   . consult-git-grep)
-	 ("M-g f"   . consult-find)
+	 ("M-s g"   . yx/consult-grep)
+	 ("M-s f"   . yx/consult-find)
 	 ("M-s l"   . consult-line)
-	 ("M-s M-l" . consult-line-multi)
+	 ("M-s L"   . consult-line-multi)
 	 ("M-s k"   . consult-keep-lines)
-	 ("M-s M-k" . consult-focus-lines)
+	 ("M-s K"   . consult-focus-lines)
 	 ("M-g i"   . consult-imenu)
 	 ("M-g g"   . consult-goto-line)
 	 ("M-g o"   . consult-outline)
@@ -72,7 +71,27 @@
   (with-eval-after-load 'org
     (keymap-set org-mode-map "M-g o" #'consult-org-heading))
   (setq xref-show-xrefs-function #'consult-xref)
-  (setq	xref-show-definitions-function #'consult-xref))
+  (setq	xref-show-definitions-function #'consult-xref)
+  :preface
+  (defun yx/consult-grep ()
+    "Search with git-grep in a Git repository, ripgrep if available,
+or fall back to consult-grep."
+    (interactive)
+    (cond
+     ((and (executable-find "git")
+	   (locate-dominating-file default-directory ".git"))
+      (call-interactively #'consult-git-grep))
+     ((executable-find "rg")
+      (call-interactively #'consult-ripgrep))
+     (t
+      (call-interactively #'consult-grep))))
+  (defun yx/consult-find ()
+    "Find files with fd when available, otherwise use find."
+    (interactive)
+    (if (or (executable-find "fd")
+	    (executable-find "fdfind"))
+	(call-interactively #'consult-fd)
+      (call-interactively #'consult-find))))
 
 (use-package consult-dir
   :bind (("C-x C-d" . consult-dir)
