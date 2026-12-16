@@ -75,7 +75,6 @@
  '(gud-highlight-current-line t)
  '(help-window-keep-selected t)
  '(help-window-select t)
- '(hs-display-lines-hidden t)
  '(hs-show-indicators t)
  '(hscroll-margin 2)
  '(ibuffer-default-sorting-mode 'major-mode)
@@ -168,7 +167,7 @@
  '(read-extended-command-predicate 'command-completion-default-include-p)
  '(read-mail-command 'gnus)
  '(reb-re-syntax 'string)
- '(recentf-auto-cleanup 'never)
+ '(recentf-auto-cleanup 300)
  '(recentf-max-saved-items 100)
  '(recentf-show-messages nil)
  '(remote-file-name-inhibit-auto-save t)
@@ -247,8 +246,12 @@
 (windmove-default-keybindings 'control)
 (windmove-swap-states-default-keybindings '(control shift))
 
-(add-hook 'text-mode-hook #'visual-wrap-prefix-mode)
-(add-hook 'text-mode-hook #'word-wrap-whitespace-mode)
+(defun yx/text-mode-init-h()
+  (setq-local line-spacing 2)
+  (variable-pitch-mode +1)
+  (word-wrap-whitespace-mode +1)
+  (visual-wrap-prefix-mode +1))
+(add-hook 'text-mode-hook #'yx/text-mode-init-h)
 
 (defun yx/global-minor-mode-init-h ()
   "Toggle frequently used global minor modes."

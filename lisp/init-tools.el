@@ -41,11 +41,9 @@
 	  org-mode
 	  org-agenda-mode
 	  eww-mode) . olivetti-mode)
-  :init
-  (setq olivetti-style 'nil)
-  (setq olivetti-mode-map nil)
-  (add-hook 'olivetti-mode-hook
-	    (lambda () (setq line-spacing (cons 0.1 0.1)))))
+  :custom
+  (olivetti-mode-map nil)
+  (olivetti-mode-on-hook nil))
 
 (use-package xutil
   :vc (:url "https://github.com/xplutoy/xutil.el" :rev :newest)
