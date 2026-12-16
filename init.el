@@ -62,6 +62,8 @@
  '(ffap-machine-p-known 'reject)
  '(fill-column 100)
  '(flymake-fringe-indicator-position 'right-fringe)
+ '(flyspell-issue-message-flag nil)
+ '(flyspell-issue-welcome-flag nil)
  '(frame-resize-pixelwise t)
  '(gdb-many-windows t)
  '(gdb-restore-window-configuration-after-quit t)
@@ -313,6 +315,13 @@
 		    ("M-，" . "M-,"))))
   (dolist (keys trans-keys)
     (keymap-set key-translation-map (car keys) (cdr keys))))
+
+(with-eval-after-load 'flyspell
+  (keymap-unset flyspell-mode-map "C-.")
+  (keymap-unset flyspell-mode-map "C-,")
+  (keymap-unset flyspell-mode-map "C-;")
+  (keymap-unset flyspell-mode-map "C-M-i")
+  (keymap-unset flyspell-mode-map "C-c $"))
 
 (with-eval-after-load 'isearch
   (keymap-substitute isearch-mode-map #'isearch-delete-char #'isearch-del-char))

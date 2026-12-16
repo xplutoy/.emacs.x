@@ -52,6 +52,7 @@
 	 ("C-c <up>" . xutil-move-region-up)
 	 ("C-c <down>" . xutil-move-region-down)
 	 ("C-c C-d" . xutil-delete-this-file)
+	 ("C-x k" . xutil-kill-current-buffer)
 	 ("C-x n ." . xutil-narrow-or-widen-dwim)
 	 ("M-;" . xutil-comment-dwim)
 	 ("M-o" . xutil-quick-window-jump)

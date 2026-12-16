@@ -35,10 +35,8 @@
 (use-package embark
   :bind (("C-;" . embark-act)
 	 ("C-." . embark-dwim))
-  :init
-  (setq prefix-help-command #'embark-prefix-help-command)
-  (with-eval-after-load 'flyspell
-    (keymap-unset flyspell-mode-map "C-." nil)))
+  :custom
+  (prefix-help-command #'embark-prefix-help-command))
 
 (use-package consult
   :bind (("C-x b"   . consult-buffer)
