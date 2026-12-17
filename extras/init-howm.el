@@ -13,9 +13,8 @@
   :demand t
   :init
   (require 'howm-org)
-  (setq howm-prefix (kbd "C-z ;"))
   (setq howm-keyword-case-fold-search t)
-  (setq howm-directory (expand-file-name "fleeting" org-directory))
+  (setq howm-directory (expand-file-name "memo" org-directory))
   ;; (add-hook 'org-mode-hook #'howm-mode) conflict with org-modern
   )
 
