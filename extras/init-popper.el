@@ -36,7 +36,6 @@
      "\\*Org Select\\*"
      "\\*Capture\\*" "^CAPTURE-.*\\.org*"
      "\\*Embark \\(Collect\\|Live\\):.*\\*$"
-     "^\\*eldoc.*\\*$"
      help-mode
      grep-mode
      occur-mode
@@ -45,7 +44,7 @@
      inferior-python-mode
      comint-mode
      compilation-mode))
-  ;; (popper-group-function #'popper-group-by-project)
+  (popper-group-function #'popper-group-by-project)
   :init
   (setopt popper-window-height
 	  (lambda (win) (let ((desired-height (floor (/ (frame-height) 3))))
