@@ -51,7 +51,6 @@
 	 ("M-y"     . consult-yank-pop)
 	 ("M-s g"   . yx/consult-grep)
 	 ("M-s f"   . yx/consult-find)
-	 ("M-s ."   . consult-line-thing-at-point)
 	 ("M-s l"   . consult-line)
 	 ("M-s L"   . consult-line-multi)
 	 ("M-s k"   . consult-keep-lines)
