@@ -33,8 +33,8 @@
   :hook (after-init . marginalia-mode))
 
 (use-package embark
-  :bind (("C-;" . embark-act)
-	 ("C-." . embark-dwim))
+  :bind (("C-." . embark-act)
+	 ("M-." . embark-dwim))
   :custom
   (prefix-help-command #'embark-prefix-help-command))
 
@@ -51,6 +51,7 @@
 	 ("M-y"     . consult-yank-pop)
 	 ("M-s g"   . yx/consult-grep)
 	 ("M-s f"   . yx/consult-find)
+	 ("M-s ."   . consult-line-thing-at-point)
 	 ("M-s l"   . consult-line)
 	 ("M-s L"   . consult-line-multi)
 	 ("M-s k"   . consult-keep-lines)

@@ -44,7 +44,7 @@
      inferior-python-mode
      comint-mode
      compilation-mode))
-  (popper-group-function #'popper-group-by-project)
+  (popper-group-function #'popper-group-by-directory)
   :init
   (setopt popper-window-height
 	  (lambda (win) (let ((desired-height (floor (/ (frame-height) 3))))

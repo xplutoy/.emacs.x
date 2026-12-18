@@ -328,6 +328,11 @@
   (keymap-unset flyspell-mode-map "C-M-i")
   (keymap-unset flyspell-mode-map "C-c $"))
 
+(keymap-global-set "<f8>" #'speedbar-window)
+(with-eval-after-load 'speedbar
+  (keymap-set speedbar-mode-map "q" #'delete-window)
+  (keymap-set speedbar-mode-map "TAB" #'speedbar-toggle-line-expansion))
+
 (with-eval-after-load 'isearch
   (keymap-substitute isearch-mode-map #'isearch-delete-char #'isearch-del-char))
 
