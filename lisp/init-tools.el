@@ -59,7 +59,9 @@
 	 ("M-s M-h" . xutil-toggle-highlight-at-point)
 	 ("M-s r" . xutil-replace-symbol-at-point)
 	 ("M-s / g" . xutil-github-search))
-  :config
+  :init
+  (setq xutil-http-proxy-port 10808)
+  (xutil-http-proxy-mode +1)
   (xutil-hl-todo-mode +1))
 
 (use-package gnus

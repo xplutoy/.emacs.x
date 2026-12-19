@@ -20,6 +20,8 @@
  '(auto-revert-verbose nil)
  '(auto-save-visited-interval 15)
  '(backward-delete-char-untabify-method 'hungry)
+ '(bibtex-align-at-equal-sign t)
+ '(bibtex-dialect 'biblatex)
  '(bidi-paragraph-direction 'left-to-right)
  '(c-default-style
    '((c-mode . "linux") (c++-mode . "linux") (java-mode . "java") (awk-mode . "awk") (other . "gnu")))
