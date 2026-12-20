@@ -23,6 +23,7 @@
   (setq evil-undo-system 'undo-redo)
   (setq evil-symbol-word-search t)
   (setq evil-disable-insert-state-bindings t)
+  (evil-mode +1)
   :config
   (evil-set-initial-state 'prog-mode 'normal)
   (evil-set-leader '(normal visual) (kbd "SPC"))
@@ -31,7 +32,7 @@
     (kbd "C-.") nil
     (kbd "C-r") nil
     (kbd "C-y") nil
-    (kdb "C-e") #'move-end-of-line
+    (kbd "C-e") #'move-end-of-line
     ;; file / dired / buffer
     (kbd "<leader> x d") #'dired
     (kbd "<leader> x j") #'dired-jump

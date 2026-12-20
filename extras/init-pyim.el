@@ -16,7 +16,6 @@
   (pyim-candidates-search-buffer-p nil)
   (pyim-english-input-switch-functions '(pyim-probe-auto-english
 					 pyim-probe-program-mode
-					 pyim-probe-evil-normal-mode
 					 pyim-probe-org-speed-commands
 					 pyim-probe-org-structure-template))
   (pyim-punctuation-half-width-functions '(pyim-probe-punctuation-line-beginning
@@ -25,7 +24,9 @@
   (use-package pyim-basedict)
   (pyim-basedict-enable)
   (pyim-default-scheme 'xiaohe-shuangpin)
-  (keymap-global-set "M-i" #'pyim-convert-string-at-point))
+  (keymap-global-set "M-i" #'pyim-convert-string-at-point)
+  (with-eval-after-load 'evil
+    (push 'pyim-probe-evil-normal-mode pyim-english-input-switch-functions)))
 
 (provide 'init-pyim)
 ;;; init-pyim.el ends here

@@ -28,6 +28,7 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-aspell-en
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-diffutils
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-gnupg
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-make
 #+end_src
 
 有些工具也可以通过 =winget= 单独安装，如下
@@ -97,7 +98,9 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
 ** 参考
 
 - [[https://sr.ht/~ashton314/emacs-bedrock/][emacs-bedrock]]
-- [[https://github.com/jamescherti/minimal-emacs.d][minimal-emacs.d]]
-- [[https://github.com/seagle0128/.emacs.d][Centaur Emacs]]
-- [[https://github.com/LionyxML/emacs-solo][Emacs Solo]]
+- [[https://github.com/jamescherti/minimal-emacs.d][jamescherti/minimal-emacs.d]]
+- [[https://github.com/seagle0128/.emacs.d][seagle0128/.emacs.d]]
+- [[https://github.com/LionyxML/emacs-solo][LiongxML/Emacs Solo]]
+- [[https://github.com/LionyxML/lemacs][LiongxML/lemacs]]
+- [[https://github.com/LionyxML/emacs-kick][LionyxML/emacs-kick]]
   
