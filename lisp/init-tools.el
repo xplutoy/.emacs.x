@@ -46,7 +46,7 @@
   (olivetti-mode-on-hook nil))
 
 (use-package xutil
-  :vc (:url "https://github.com/xplutoy/xutil.el" :rev :newest)
+  :ensure nil
   :bind (("C-^" . xutil-top-join-line)
 	 ("C-g" . xutil-keyboard-quit)
 	 ("C-c <up>" . xutil-move-region-up)
@@ -66,7 +66,7 @@
 
 (use-package gnus
   :ensure nil
-  :init
+  :config
   (setopt smtpmail-smtp-user user-mail-address)
   (setopt smtpmail-smtp-server "smtp.qq.com")
   (setopt smtpmail-smtp-service 465)
