@@ -16,5 +16,11 @@
 
 (use-package doric-themes)
 
+(use-package catppuccin-theme
+  :custom
+  (catppuccin-flavor 'Latte)
+  (catppuccin-italic-comments t)
+  (catppuccin-dark-line-numbers-background t))
+
 (provide 'init-themes)
 ;;; init-themes.el ends here

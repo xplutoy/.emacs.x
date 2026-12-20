@@ -18,6 +18,7 @@
   (setq rimel-schema "double_pinyin_flypy")
   (setq rimel-disable-predicates '(rimel-predicate-prog-in-code-p
 				   rimel-predicate-after-alphabet-char-p
+				   rimel-predicate-evil-mode-p
 				   rimel-predicate-current-uppercase-letter-p
 				   rimel-predicate-org-in-src-block-p))
   (rimel-regexp-mode 1)

@@ -28,3 +28,4 @@
 # Local machine config — copy user-config.example and edit, don't track it.
 /user-config.el
 /etc/rime/
+/user-lisp/.user-lisp-autoloads.el

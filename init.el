@@ -40,6 +40,7 @@
  '(cua-rectangle-mark-key [C-S-return])
  '(delete-by-moving-to-trash t)
  '(delete-old-versions t)
+ '(diff-default-read-only t)
  '(dired-auto-revert-buffer 'dired-directory-changed-p)
  '(dired-clean-confirm-killing-deleted-buffers nil)
  '(dired-dwim-target t)
@@ -170,6 +171,8 @@
  '(package-check-signature nil)
  '(package-install-upgrade-built-in t)
  '(prettify-symbols-unprettify-at-point 'right-edge)
+ '(proced-enable-color-flag t)
+ '(proced-tree-flag t)
  '(project-mode-line t)
  '(project-vc-extra-root-markers '(".dir-locals.el"))
  '(project-vc-ignores '(".venv" ".vscode" ".git" "build"))
@@ -224,6 +227,7 @@
  '(version-control t)
  '(view-lossage-auto-refresh t)
  '(view-read-only t)
+ '(wdired-allow-to-change-permissions 'advanced)
  '(winner-boring-buffers
    '("*Completions*" "*Help*" "*Buffer List*" "*Compile-Log*" "*Messages*" "*Backtrace*"))
  '(winner-boring-buffers-regexp "^magit")
@@ -270,7 +274,7 @@
 
 (defun yx/global-minor-mode-init-h ()
   "Toggle frequently used global minor modes."
-
+  (tooltip-mode -1)
   (which-key-mode +1)
   (global-completion-preview-mode +1)
   (global-prettify-symbols-mode +1)
@@ -352,7 +356,7 @@
 (dolist (charset '(han cjk-misc))
   (set-fontset-font t charset (font-spec :family yx/font-cn :height 1.0)))
 
-(load-theme 'modus-operandi t)
+(load-theme 'modus-operandi :no-confirm)
 
 (setopt nobreak-char-display nil)
 (setopt mode-line-end-spaces '(:eval (if (display-graphic-p) " 　" "-%-")))
@@ -418,5 +422,7 @@
 (require 'init-org-modern)
 (require 'init-valign)
 (require 'init-flash)
+(require 'init-evil)
+(require 'init-themes)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
