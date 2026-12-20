@@ -18,7 +18,7 @@
 
 (use-package catppuccin-theme
   :custom
-  (catppuccin-flavor 'Latte)
+  ;; (catppuccin-flavor 'latte)
   (catppuccin-italic-comments t)
   (catppuccin-dark-line-numbers-background t))
 

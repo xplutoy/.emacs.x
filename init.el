@@ -38,6 +38,7 @@
  '(completions-group t)
  '(completions-sort 'historical)
  '(cua-rectangle-mark-key [C-S-return])
+ '(custom-safe-themes t)
  '(delete-by-moving-to-trash t)
  '(delete-old-versions t)
  '(diff-default-read-only t)
@@ -356,7 +357,8 @@
 (dolist (charset '(han cjk-misc))
   (set-fontset-font t charset (font-spec :family yx/font-cn :height 1.0)))
 
-(load-theme 'modus-operandi :no-confirm)
+;; use auto-dark
+;; (load-theme 'modus-operandi :no-confirm)
 
 (setopt nobreak-char-display nil)
 (setopt mode-line-end-spaces '(:eval (if (display-graphic-p) " 　" "-%-")))
@@ -404,6 +406,7 @@
 (require 'init-programing)
 
 ;;;; extras
+(require 'init-auto-dark)
 (require 'init-gcmh)
 (require 'init-gptel)
 (require 'init-denote)
