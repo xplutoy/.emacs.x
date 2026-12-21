@@ -526,6 +526,15 @@ as git and curl."
       (xutil--enable-http-proxy)
     (xutil--disable-http-proxy)))
 
+;;;###autoload
+(defun xutil-toggle-delete-other-windows ()
+  "Delete other windows in frame if any, or restore previous window config."
+  (interactive)
+  (if (and winner-mode
+           (equal (selected-window) (next-window)))
+      (winner-undo)
+    (delete-other-windows)))
+
 
 (provide 'xutil)
 ;;; xutil.el ends here

@@ -51,6 +51,7 @@
 	 ("C-g" . xutil-keyboard-quit)
 	 ("C-c <up>" . xutil-move-region-up)
 	 ("C-c <down>" . xutil-move-region-down)
+	 ("C-x 1" . xutil-toggle-delete-other-windows)
 	 ("C-x k" . xutil-kill-current-buffer)
 	 ("C-x K" . xutil-delete-this-file)
 	 ("C-x C-n" . xutil-narrow-or-widen-dwim)
@@ -60,7 +61,7 @@
 	 ("M-s r" . xutil-replace-symbol-at-point)
 	 ("M-s / g" . xutil-github-search))
   :init
-  (setq xutil-http-proxy-port 10808)
+  (setq xutil-http-proxy-port 10800)
   (xutil-http-proxy-mode +1)
   (xutil-hl-todo-mode +1))
 

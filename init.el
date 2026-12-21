@@ -28,6 +28,8 @@
  '(c-ts-indent-offset 8)
  '(c-ts-mode-indent-style 'linux)
  '(calendar-date-style 'iso)
+ '(calendar-latitude 30.67)
+ '(calendar-longitude 104.07)
  '(calendar-week-start-day 1)
  '(comint-scroll-to-bottom-on-input t)
  '(compilation-auto-jump-to-first-error t)
@@ -38,6 +40,7 @@
  '(completions-group t)
  '(completions-sort 'historical)
  '(cua-rectangle-mark-key [C-S-return])
+ '(cursor-in-non-selected-windows nil)
  '(custom-safe-themes t)
  '(delete-by-moving-to-trash t)
  '(delete-old-versions t)
@@ -102,6 +105,7 @@
  '(ispell-quietly t)
  '(jit-lock-defer-time 0)
  '(kill-buffer-quit-windows t)
+ '(kill-do-not-save-duplicates t)
  '(kill-region-dwim 'emacs-word)
  '(line-move-visual nil)
  '(mail-user-agent 'gnus-user-agent)
@@ -170,7 +174,6 @@
  '(org-use-tag-inheritance "^@")
  '(org-yank-adjusted-subtrees t)
  '(package-check-signature nil)
- '(package-install-upgrade-built-in t)
  '(prettify-symbols-unprettify-at-point 'right-edge)
  '(proced-enable-color-flag t)
  '(proced-tree-flag t)
@@ -229,6 +232,7 @@
  '(view-lossage-auto-refresh t)
  '(view-read-only t)
  '(wdired-allow-to-change-permissions 'advanced)
+ '(window-combination-resize t)
  '(winner-boring-buffers
    '("*Completions*" "*Help*" "*Buffer List*" "*Compile-Log*" "*Messages*" "*Backtrace*"))
  '(winner-boring-buffers-regexp "^magit")
@@ -263,6 +267,8 @@
 				(display-buffer-no-window)
 				(allow-no-window . t))))
 
+(put 'narrow-to-region 'disabled nil)
+
 (windmove-default-keybindings 'control)
 (windmove-swap-states-default-keybindings '(control shift))
 
@@ -295,7 +301,8 @@
   (window-divider-mode +1)
   (global-hl-line-mode +1)
   (pixel-scroll-precision-mode +1)
-  (toggle-indicate-empty-lines +1))
+  (toggle-indicate-empty-lines +1)
+  (minibuffer-regexp-mode +1))
 
 (add-hook 'after-init-hook #'yx/global-minor-mode-init-h)
 
@@ -357,8 +364,8 @@
 (dolist (charset '(han cjk-misc))
   (set-fontset-font t charset (font-spec :family yx/font-cn :height 1.0)))
 
-;; use auto-dark
 ;; (load-theme 'modus-operandi :no-confirm)
+(load-theme 'modus-vivendi :no-confirm)
 
 (setopt nobreak-char-display nil)
 (setopt mode-line-end-spaces '(:eval (if (display-graphic-p) " 　" "-%-")))
@@ -406,7 +413,6 @@
 (require 'init-programing)
 
 ;;;; extras
-(require 'init-auto-dark)
 (require 'init-gcmh)
 (require 'init-gptel)
 (require 'init-denote)
@@ -425,7 +431,9 @@
 (require 'init-org-modern)
 (require 'init-valign)
 (require 'init-flash)
-(require 'init-evil)
+;; (require 'init-evil)
 (require 'init-themes)
+;; (require 'init-auto-dark)
+;; (require 'init-circadian)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)

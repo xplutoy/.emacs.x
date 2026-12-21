@@ -11,7 +11,7 @@
 
 (use-package auto-dark
   :init
-  (setq auto-dark-themes '((modus-operandi) (modus-vivendi)))
+  (setq auto-dark-themes '((modus-vivendi) (modus-operandi)))
   (auto-dark-mode +1))
 
 (provide 'init-auto-dark)
