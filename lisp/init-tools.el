@@ -41,9 +41,9 @@
 	  org-mode
 	  org-agenda-mode
 	  eww-mode) . olivetti-mode)
-  :custom
-  (olivetti-mode-map nil)
-  (olivetti-mode-on-hook nil))
+  :init
+  (setq olivetti-mode-map nil)
+  (setq olivetti-mode-on-hook nil))
 
 (use-package xutil
   :ensure nil
