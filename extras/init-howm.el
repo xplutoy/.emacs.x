@@ -13,7 +13,6 @@
   :demand t
   :init
   (require 'howm-org)
-  (setq howm-follow-theme t)
   (setq howm-keyword-case-fold-search t)
   (setq howm-refresh-after-save nil)
   (setq howm-directory (expand-file-name "memo" org-directory))

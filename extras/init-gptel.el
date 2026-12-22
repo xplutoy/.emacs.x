@@ -28,7 +28,7 @@
   (setopt gptel-mode 'qwen4-max)
   (setopt gptel-backend (gptel-get-backend "Qwen"))
   (setopt gptel-default-mode 'org-mode)
-  (setopt gptel-log-level 'debug)
+  ;; (setopt gptel-log-level 'debug)
   (setopt gptel-curl-extra-args '("-y60"))
 
   (add-hook 'gptel-mode-hook #'gptel-highlight-mode)

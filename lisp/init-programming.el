@@ -93,7 +93,7 @@
 
 ;; c/cpp
 (c-set-offset 'innamespace 0)
-(add-hook 'c++-mode-hook #'eglot-ensure)
+(add-hook 'c-ts-base-mode-hook #'eglot-ensure)
 
-(provide 'init-programing)
-;;; init-programing.el ends here
+(provide 'init-programming)
+;;; init-programming.el ends here

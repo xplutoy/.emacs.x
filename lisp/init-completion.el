@@ -24,7 +24,7 @@
 
 (use-package corfu
   :hook ((prog-mode text-mode) . corfu-mode)
-  :init
+  :config
   (setopt corfu-auto t)
   (corfu-indexed-mode +1)
   (keymap-set corfu-map "M-q" #'corfu-quick-complete))
@@ -93,6 +93,9 @@ or fall back to consult-grep."
 	(call-interactively #'consult-fd)
       (call-interactively #'consult-find))))
 
+(use-package embark-consult
+  :after (embark consult))
+
 (use-package consult-dir
   :bind (("C-x C-d" . consult-dir)
 	 :map vertico-map
@@ -107,6 +110,12 @@ or fall back to consult-grep."
 (use-package hotfuzz
   :init
   (push 'hotfuzz completion-styles))
+
+(use-package cape
+  :bind ("C-c p" . cape-prefix-map)
+  :init
+  (add-hook 'completion-at-point-functions #'cape-dabbrev)
+  (add-hook 'completion-at-point-functions #'cape-file))
 
 
 (provide 'init-completion)

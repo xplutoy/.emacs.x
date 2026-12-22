@@ -412,7 +412,7 @@
 (require 'init-tools)
 (require 'init-completion)
 (require 'init-writing)
-(require 'init-programing)
+(require 'init-programming)
 
 ;;;; extras
 (require 'init-gcmh)
@@ -437,5 +437,6 @@
 (require 'init-themes)
 ;; (require 'init-auto-dark)
 ;; (require 'init-circadian)
+(require 'init-formatter)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
