@@ -10,6 +10,7 @@
 ;;; Code:
 
 (use-package org-modern
+  :after org
   :init (global-org-modern-mode +1))
 
 (provide 'init-org-modern)
