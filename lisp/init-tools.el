@@ -49,6 +49,7 @@
   :ensure nil
   :bind (("C-^" . xutil-top-join-line)
 	 ("C-g" . xutil-keyboard-quit)
+	 ("C-:" . xutil-viper-ex)
 	 ("C-c <up>" . xutil-move-region-up)
 	 ("C-c <down>" . xutil-move-region-down)
 	 ("C-x 1" . xutil-toggle-delete-other-windows)

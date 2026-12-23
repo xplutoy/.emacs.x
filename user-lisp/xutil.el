@@ -416,8 +416,8 @@ Otherwise jump to a window by typing its assigned character label."
                                      (overlay-put overlay 'after-string
                                                   (propertize (format "[%s]" key)
                                                               'face '(:foreground "white"
-                                                                   :background "blue"
-                                                                   :weight bold)))
+										  :background "blue"
+										  :weight bold)))
                                      (overlay-put overlay 'window window)
                                      overlay))
                                  window-map))
@@ -469,20 +469,20 @@ Otherwise jump to a window by typing its assigned character label."
     (kill-current-buffer)))
 
 (defun xutil-kill-current-buffer (&optional arg)
-    "Kill current buffer, DWIM.
+  "Kill current buffer, DWIM.
 
 - If prefix argument ARG is set, call `kill-buffer' instead.
 - If in a server buffer with active clients, call `server-edit'.
 - Otherwise, call `kill-current-buffer'."
-    (interactive "P")
-    (cond (arg
-           (call-interactively #'kill-buffer))
-          ((and (bound-and-true-p server-process)
-                server-buffer-clients)
-           (cl-letf ((inhibit-message t)
-                     ((symbol-function 'y-or-n-p) #'always))
-             (server-edit)))
-          ((kill-current-buffer))))
+  (interactive "P")
+  (cond (arg
+         (call-interactively #'kill-buffer))
+        ((and (bound-and-true-p server-process)
+              server-buffer-clients)
+         (cl-letf ((inhibit-message t)
+                   ((symbol-function 'y-or-n-p) #'always))
+           (server-edit)))
+        ((kill-current-buffer))))
 
 
 (defvar url-proxy-services nil)
@@ -534,6 +534,12 @@ as git and curl."
            (equal (selected-window) (next-window)))
       (winner-undo)
     (delete-other-windows)))
+
+;;;###autoload
+(defun xutil-viper-ex ()
+  (interactive)
+  (require 'viper-cmd)
+  (call-interactively #'viper-ex))
 
 
 (provide 'xutil)
