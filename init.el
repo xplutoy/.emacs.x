@@ -438,5 +438,6 @@
 ;; (require 'init-auto-dark)
 ;; (require 'init-circadian)
 (require 'init-formatter)
+(require 'init-agent-shell)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
