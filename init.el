@@ -443,5 +443,6 @@
 (require 'init-formatter)
 (require 'init-agent-shell)
 (provide 'init-stripspace)
+(require 'init-dumb-jump)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)

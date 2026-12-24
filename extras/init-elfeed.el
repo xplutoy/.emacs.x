@@ -25,7 +25,8 @@
 		  ("https://rss.arxiv.org/rss/cs.RO" :no-update t)
 		  ("https://rss.arxiv.org/rss/cs.CV" :no-update t)
 		  ("https://manateelazycat.github.io/feed.xml" :title "LazyCat")
-		  ("https://www.ruanyifeng.com/blog/atom.xml")))
+		  ("https://www.ruanyifeng.com/blog/atom.xml")
+		  ("https://www.jamescherti.com/feed/")))
   :config
   (when yx/winp
     (setopt elfeed-use-curl nil))
