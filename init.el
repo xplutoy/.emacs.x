@@ -59,6 +59,7 @@
  '(eglot-extend-to-xref t)
  '(eglot-report-progress nil)
  '(eglot-sync-connect nil)
+ '(eldoc-documentation-strategy 'eldoc-documentation-compose-eagerly)
  '(eldoc-echo-area-prefer-doc-buffer 'maybe)
  '(eldoc-echo-area-use-multiline-p 5)
  '(eldoc-help-at-pt t)
@@ -441,5 +442,6 @@
 ;; (require 'init-circadian)
 (require 'init-formatter)
 (require 'init-agent-shell)
+(provide 'init-stripspace)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
