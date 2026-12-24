@@ -29,3 +29,4 @@
 /user-config.el
 /etc/rime/
 /user-lisp/.user-lisp-autoloads.el
+/agent-shell/

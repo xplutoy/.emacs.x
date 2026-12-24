@@ -59,6 +59,8 @@
  '(eglot-extend-to-xref t)
  '(eglot-report-progress nil)
  '(eglot-sync-connect nil)
+ '(eldoc-echo-area-prefer-doc-buffer 'maybe)
+ '(eldoc-echo-area-use-multiline-p 5)
  '(eldoc-help-at-pt t)
  '(elisp-fontify-semantically t)
  '(enable-recursive-minibuffers t)

@@ -12,7 +12,7 @@
 (use-package agent-shell
   :bind ("C-z h" . agent-shell)
   :custom
-  (agent-shell-preferred-agent-config 'deepseek)
+  (agent-shell-command-completion-enabled nil)
   (agent-shell-deepseek-default-config-options '(("model" . "[\"qwen4-max\",\"qwen4-max\"]")
                                                  ("reasoning_effort" . "high"))))
 
