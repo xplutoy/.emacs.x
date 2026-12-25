@@ -66,7 +66,7 @@
   :bind (("C-c v" . magit-file-dispatch))
   :custom
   (magit-save-repository-buffers 'dontask)
-  (magit-diff-refine-hunk 'all)
+  (magit-diff-refine-hunk t)
   (magit-bury-buffer-function #'magit-restore-window-configuration)
   (magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1))
 
