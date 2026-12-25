@@ -18,7 +18,6 @@
  '(abbrev-mode t)
  '(auto-revert-avoid-polling t)
  '(auto-revert-verbose nil)
- '(auto-save-visited-interval 15)
  '(backward-delete-char-untabify-method 'hungry)
  '(bibtex-align-at-equal-sign t)
  '(bibtex-dialect 'biblatex)
@@ -242,7 +241,8 @@
    '("*Completions*" "*Help*" "*Buffer List*" "*Compile-Log*" "*Messages*" "*Backtrace*"))
  '(winner-boring-buffers-regexp "^magit")
  '(word-wrap-by-category t)
- '(xref-history-storage 'xref-window-local-history))
+ '(xref-history-storage 'xref-window-local-history)
+ '(xref-show-definitions-function 'xref-show-definitions-completing-read))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
