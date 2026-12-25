@@ -110,6 +110,7 @@
  '(kill-do-not-save-duplicates t)
  '(kill-region-dwim 'emacs-word)
  '(line-move-visual nil)
+ '(load-prefer-newer t)
  '(mail-user-agent 'gnus-user-agent)
  '(message-confirm-send t)
  '(message-directory "~/.Mail/")
