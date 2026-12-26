@@ -10,12 +10,12 @@
 ;;; Code:
 
 (use-package kirigami
+  :bind ("C-c z" . kirigami-toggle-fold)
   :custom
   (kirigami-show-menu-bar t)
   (kirigami-show-context-menu t)
-  :init
-  (kirigami-global-mode +1)
-  (keymap-global-set "C-c z" #'kirigami-toggle-fold))
+  :config
+  (kirigami-global-mode +1))
 
 
 (provide 'init-kirigami)
