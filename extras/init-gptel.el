@@ -13,7 +13,7 @@
   :bind (("C-z r" . gptel-rewrite)
 	 ("C-z m" . gptel-menu)
 	 ("C-z <return>" . gptel-send))
-  :init
+  :config
   (gptel-make-deepseek "DeepSeek"
     :key 'gptel-api-key
     :stream t)

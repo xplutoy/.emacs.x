@@ -10,7 +10,7 @@
 ;;; Code:
 
 (use-package howm
-  :demand t
+  :defer 1.5
   :init
   (require 'howm-org)
   (setq howm-keyword-case-fold-search t)

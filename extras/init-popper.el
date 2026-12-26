@@ -45,10 +45,10 @@
      comint-mode
      compilation-mode))
   (popper-group-function #'popper-group-by-directory)
-  :init
+  :config
   (setopt popper-window-height
 	  (lambda (win) (let ((desired-height (floor (/ (frame-height) 3))))
-		     (fit-window-to-buffer win desired-height desired-height))))
+			  (fit-window-to-buffer win desired-height desired-height))))
   (popper-mode +1)
   (popper-echo-mode +1))
 

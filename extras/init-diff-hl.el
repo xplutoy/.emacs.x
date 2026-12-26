@@ -10,7 +10,8 @@
 ;;; Code:
 
 (use-package diff-hl
-  :init
+  :defer 2
+  :config
   (setopt diff-hl-draw-borders nil)
   (setopt diff-hl-update-async 'thread)
   (setopt diff-hl-disable-on-remote t)

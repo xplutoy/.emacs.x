@@ -10,10 +10,10 @@
 ;;; Code:
 
 (use-package flash
-  :init
+  :bind ("M-g j" . flash-jump)
+  :config
   (setopt flash-autojump t)
   (setopt flash-min-pattern-length 2)
-  (keymap-global-set "M-g j" #'flash-jump)
   (flash-isearch-mode +1))
 
 (provide 'init-flash)
