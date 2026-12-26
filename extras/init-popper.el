@@ -10,6 +10,7 @@
 ;;; Code:
 
 (use-package popper
+  :defer 1.0
   :bind (("M-`"   . popper-toggle)
 	 ("C-`"   . popper-cycle)
 	 ("C-M-`" . popper-toggle-type))
