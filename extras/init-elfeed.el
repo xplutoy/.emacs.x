@@ -24,8 +24,8 @@
 		  ("https://rss.arxiv.org/rss/cs.CV" :no-update t)
 		  ("https://www.ruanyifeng.com/blog/atom.xml")
 		  ("https://www.jamescherti.com/feed/")
-		  ("https://towardsdatascience.com/feed" :fetch-link replace :readable t)
-		  ("https://huggingface.co/blog/feed.xml" :fetch-link replace :readable t)))
+		  ("https://towardsdatascience.com/feed")
+		  ("https://huggingface.co/blog/feed.xml")))
   :config
   (defun yx/elfeed-show-quit ()
     "Kill current elfeed-entry buffer and switch to elfeed-search buffer."
