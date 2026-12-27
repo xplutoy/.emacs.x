@@ -6,7 +6,11 @@ An Emacs Configuration that Meets My Minimum Requirements.
 
 *** Windows
 
-直接使用官网提供的安装器（[[https://mirrors.tuna.tsinghua.edu.cn/gnu/emacs/windows][emacs-31.1-installer-UCRT64.exe]]）进行安装。
+1. 直接使用官网提供的安装器（[[https://mirrors.tuna.tsinghua.edu.cn/gnu/emacs/windows][emacs-31.1-installer-UCRT64.exe]]）进行安装
+2. 用msys2进行安装：
+       #+begin_src sh
+	 pacman -S ucrt64/mingw-w64-ucrt-x86_64-emacs
+    #+end_src
 
 **** 设置 HOME 环境变量
 
@@ -29,6 +33,7 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-diffutils
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-gnupg
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-make
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-graphviz
 #+end_src
 
 有些工具也可以通过 =winget= 单独安装，如下
@@ -66,6 +71,9 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
   winget install -e --id MiKTeX.MiKTeX
   winget install -e --id Microsoft.PowerShell
   winget install -e --id cURL.cURL
+  winget install -e --id EclipseAdoptium.Temurin.25.JDK
+  winget install -e --id Graphviz.Graphviz
+  winget install -e --id Terrastruct.D2
 #+end_src
 
 *** MacOS

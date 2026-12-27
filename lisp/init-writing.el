@@ -25,6 +25,7 @@
 (setopt org-preview-latex-image-directory (nol-expand-var "ltximg/"))
 (setopt org-cite-global-bibliography `(,(expand-file-name "bibliography.bib" org-directory)))
 (setopt org-yank-image-save-method (expand-file-name "images" my-org-attach-dir))
+(setopt org-plantuml-jar-path (nol-expand-var "plantuml.jar"))
 
 (setopt org-capture-templates
 	'(("t" "Task" entry (file+headline "" "Tasks") "** TODO %?")
@@ -53,7 +54,8 @@
    'org-babel-load-languages '((python . t)
 			       (emacs-lisp . t)
 			       (R . t)
-			       (julia . t)))
+			       (julia . t)
+			       (plantuml .t)))
   (add-to-list 'org-babel-default-header-args '(:eval . "no-export") t)
 
   (plist-put org-format-latex-options :scale 1.5)
