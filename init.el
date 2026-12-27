@@ -29,6 +29,8 @@
  '(calendar-date-style 'iso)
  '(calendar-latitude 30.67)
  '(calendar-longitude 104.07)
+ '(calendar-mark-diary-entries-flag t)
+ '(calendar-time-zone-style 'numeric)
  '(calendar-week-start-day 1)
  '(comint-scroll-to-bottom-on-input t)
  '(compilation-auto-jump-to-first-error t)
