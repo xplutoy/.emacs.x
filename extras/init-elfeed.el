@@ -14,22 +14,19 @@
   :custom
   (elfeed-curl-timeout 5)
   (elfeed-feeds '(("https://planet.emacslife.com/atom.xml")
-		  ("https://towardsdatascience.com/feed")
 		  ("https://www.cppstories.com/index.xml")
 		  ("https://federicosarrocco.com/rss.xml")
 		  ("https://eli.thegreenplace.net/feeds/all.atom.xml")
 		  ("https://spaces.ac.cn/feed")
-		  ("https://neozhaoliang.github.io/atom.xml")
 		  ("https://johncarlosbaez.wordpress.com/feed/")
 		  ("https://lilianweng.github.io/index.xml")
 		  ("https://rss.arxiv.org/rss/cs.RO" :no-update t)
 		  ("https://rss.arxiv.org/rss/cs.CV" :no-update t)
-		  ("https://manateelazycat.github.io/feed.xml" :title "LazyCat")
 		  ("https://www.ruanyifeng.com/blog/atom.xml")
-		  ("https://www.jamescherti.com/feed/")))
+		  ("https://www.jamescherti.com/feed/")
+		  ("https://towardsdatascience.com/feed" :fetch-link replace :readable t)
+		  ("https://huggingface.co/blog/feed.xml" :fetch-link replace :readable t)))
   :config
-  (when yx/winp
-    (setopt elfeed-use-curl nil))
   (defun yx/elfeed-show-quit ()
     "Kill current elfeed-entry buffer and switch to elfeed-search buffer."
     (interactive)
