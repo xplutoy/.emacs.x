@@ -446,5 +446,7 @@
 (provide 'init-stripspace)
 (require 'init-dumb-jump)
 (require 'init-plantuml-mode)
+(require 'init-dired+)
+(require 'init-lang-lean)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
