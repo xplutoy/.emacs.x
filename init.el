@@ -443,7 +443,7 @@
 ;; (require 'init-circadian)
 (require 'init-formatter)
 (require 'init-agent-shell)
-(provide 'init-stripspace)
+(require 'init-stripspace)
 (require 'init-dumb-jump)
 (require 'init-plantuml-mode)
 (require 'init-dired+)
