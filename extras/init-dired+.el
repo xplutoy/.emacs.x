@@ -19,5 +19,5 @@
 	      ("<tab>" . #'dired-subtree-toggle))
   )
 
-(provide 'init-diredfl)
-;;; init-diredfl.el ends here
+(provide 'init-dired+)
+;;; init-dired+.el ends here
