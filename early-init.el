@@ -17,6 +17,7 @@
 (setopt frame-inhibit-implied-resize t)
 (setopt redisplay-skip-fontification-on-input t)
 (setopt read-process-output-max (* 8 1024 1024))
+(setopt gc-cons-threshold most-positive-fixnum)
 
 (setq-default bidi-display-reordering nil)
 

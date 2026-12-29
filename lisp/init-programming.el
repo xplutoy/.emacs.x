@@ -45,10 +45,10 @@
 
 (with-eval-after-load 'eglot
   (fset #'jsonrpc--log-event #'ignore)
-  (keymap-set eglot-mode-map "C-c l r" #'eglot-rename)
-  (keymap-set eglot-mode-map "C-c l f" #'eglot-format)
-  (keymap-set eglot-mode-map "C-c l a" #'eglot-code-actions)
-  (keymap-set eglot-mode-map "C-c l h" #'eglot-help-at-point))
+  (keymap-set eglot-mode-map "C-c e r" #'eglot-rename)
+  (keymap-set eglot-mode-map "C-c e f" #'eglot-format)
+  (keymap-set eglot-mode-map "C-c e a" #'eglot-code-actions)
+  (keymap-set eglot-mode-map "C-c e h" #'eglot-help-at-point))
 
 (with-eval-after-load 'flymake
   (keymap-set flymake-mode-map "M-g p" #'flymake-goto-prev-error)
