@@ -222,6 +222,7 @@
  '(tab-line-close-button-show 'selected)
  '(tags-revert-without-query t)
  '(track-eol t)
+ '(tramp-copy-size-limit 1024000)
  '(tramp-use-scp-direct-remote-copying t)
  '(treesit-enabled-modes t)
  '(use-dialog-box nil)
