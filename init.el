@@ -71,6 +71,7 @@
  '(eshell-history-isearch 'dwim)
  '(fast-but-imprecise-scrolling t)
  '(ffap-machine-p-known 'reject)
+ '(ffap-require-prefix t)
  '(fill-column 100)
  '(flymake-fringe-indicator-position 'right-fringe)
  '(flyspell-issue-message-flag nil)
@@ -258,6 +259,8 @@
  '(org-level-4 ((t (:weight medium :height 1.05))))
  '(org-quote ((t (:inherit org-block :slant italic)))))
 
+(put 'narrow-to-region 'disabled nil)
+
 ;;; Build-in
 
 (defconst yx/macp   (eq system-type 'darwin))
@@ -275,11 +278,6 @@
 (setopt display-buffer-alist '(("\\`\\*\\(Org Links\\|Compile-Log\\)\\*\\'"
 				(display-buffer-no-window)
 				(allow-no-window . t))))
-
-(put 'narrow-to-region 'disabled nil)
-
-(windmove-default-keybindings 'control)
-(windmove-swap-states-default-keybindings '(control shift))
 
 (defun yx/text-mode-init-h()
   (setq-local line-spacing 0.25)
@@ -316,6 +314,10 @@
 (add-hook 'after-init-hook #'yx/global-minor-mode-init-h)
 
 ;;; Keybindings
+
+(ffap-bindings)
+(windmove-default-keybindings 'control)
+(windmove-swap-states-default-keybindings '(control shift))
 
 (keymap-global-unset "C-z")
 (keymap-global-unset "<pinch>")
