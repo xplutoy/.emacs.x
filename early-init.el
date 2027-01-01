@@ -20,9 +20,7 @@
 (setopt gc-cons-threshold most-positive-fixnum)
 
 (setq-default bidi-display-reordering nil)
-
-(prefer-coding-system 'utf-8)
-(set-language-environment "UTF-8")
+(setq-default buffer-file-coding-system 'utf-8-unix)
 
 (defvar yx/font-en-v "Aporetic Sans")
 (defvar yx/font-en-f "Aporetic Sans Mono")

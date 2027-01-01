@@ -34,6 +34,7 @@ Emacs 会优先到 HOME 环境变量指定的地址去寻找配置文件。
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-gnupg
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-make
   pacman -S ucrt64/mingw-w64-ucrt-x86_64-graphviz
+  pacman -S ucrt64/mingw-w64-ucrt-x86_64-mpv
 #+end_src
 
 有些工具也可以通过 =winget= 单独安装，如下

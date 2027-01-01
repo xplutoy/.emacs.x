@@ -140,6 +140,7 @@
  '(org-agenda-start-with-log-mode 'only)
  '(org-blank-before-new-entry '((heading) (plain-list-item)))
  '(org-cite-export-processors '((t basic "numeric" "numeric")))
+ '(org-clock-in-switch-to-state "NEXT")
  '(org-crypt-key nil)
  '(org-cycle-include-plain-lists 'integrate)
  '(org-cycle-separator-lines -1)
@@ -453,5 +454,6 @@
 (require 'init-plantuml-mode)
 (require 'init-dired+)
 (require 'init-lang-lean)
+(require 'init-ready-player)
 
 (load (locate-user-emacs-file "user-config.el") :noerror)
