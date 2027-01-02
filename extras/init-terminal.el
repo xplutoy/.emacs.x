@@ -18,7 +18,6 @@
   :init (setopt eat-kill-buffer-on-exit t))
 
 (use-package ghostel
-  :after project
   :bind (("C-S-t" . ghostel)
 	 :map project-prefix-map
 	 ("t" . ghostel-project)
@@ -31,7 +30,8 @@
 	 (eshell-load  . ghostel-eshell-visual-command-mode))
   :config
   (setopt ghostel-shell (or (executable-find "pwsh") (getenv "SHELL")))
-  (add-to-list 'project-switch-commands '(ghostel-project "Ghostel") t))
+  (with-eval-after-load 'project
+    (add-to-list 'project-switch-commands '(ghostel-project "Ghostel") t)))
 
 (provide 'init-terminal)
 ;;; init-terminal.el ends here

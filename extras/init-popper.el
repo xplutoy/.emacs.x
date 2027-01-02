@@ -31,7 +31,7 @@
      "^\\*.*eshell.*\\*.*$" eshell-mode
      "^\\*.*shell.*\\*.*$" shell-mode
      "^\\*.*terminal.*\\*.*$" term-mode
-     "^\\*ghostel\\*$" ghostel-mode
+     ;; "^\\*ghostel\\*$" ghostel-mode
      "\\*eat\\*" eat-mode
      "\\*Agenda Commands\\*"
      "\\*Org Select\\*"
