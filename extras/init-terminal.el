@@ -13,7 +13,8 @@
   :disabled t
   :bind ("C-S-t" . eat-project)
   :hook ((eshell-load . eat-eshell-mode)
-	 (eshell-load . eat-eshell-visual-command-mode))
+	 (eshell-load . eat-eshell-visual-command-mode)
+	 (eshell-mode . mode-line-invisible-mode))
   :init (setopt eat-kill-buffer-on-exit t))
 
 (use-package ghostel
@@ -24,8 +25,10 @@
 	 :map ghostel-semi-char-mode-map
 	 ("M-o" . nil)
 	 ("M-s" . nil))
-  :hook ((after-init . ghostel-comint-global-mode)
-	 (eshell-load . ghostel-eshell-visual-command-mode))
+  :hook ((ghostel-mode . mode-line-invisible-mode)
+	 (after-init   . ghostel-comint-global-mode)
+	 (after-init   . ghostel-compile-global-mode)
+	 (eshell-load  . ghostel-eshell-visual-command-mode))
   :config
   (setopt ghostel-shell (or (executable-find "pwsh") (getenv "SHELL")))
   (add-to-list 'project-switch-commands '(ghostel-project "Ghostel") t))

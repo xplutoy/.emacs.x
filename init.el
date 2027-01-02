@@ -367,10 +367,6 @@
 (with-eval-after-load 'isearch
   (keymap-substitute isearch-mode-map #'isearch-delete-char #'isearch-del-char))
 
-(use-package mode-line-invisible-mode
-  :ensure nil
-  :hook (help-mode term-mode shell-mode eshell-mode comint-mode eat-mode ghostel-mode))
-
 ;;; UI
 
 (dolist (charset '(han cjk-misc))

@@ -24,6 +24,7 @@
 (with-eval-after-load 'eshell
   (defun yx/eshell-init-h ()
     (eshell-hist-mode +1)
+    (mode-line-invisible-mode +1)
     (keymap-local-set "C-l" #'eshell-clear))
   (add-hook 'eshell-mode-hook #'yx/eshell-init-h)
   (push 'eshell-rebind eshell-modules-list))
